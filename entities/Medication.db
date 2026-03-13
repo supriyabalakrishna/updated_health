@@ -1,0 +1,51 @@
+{
+  "name": "Medication",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Medication name"
+    },
+    "dosage": {
+      "type": "string",
+      "description": "Dosage information"
+    },
+    "frequency": {
+      "type": "string",
+      "enum": [
+        "once_daily",
+        "twice_daily",
+        "three_times_daily",
+        "as_needed"
+      ],
+      "description": "How often the medication is taken"
+    },
+    "time_of_day": {
+      "type": "string",
+      "enum": [
+        "morning",
+        "afternoon",
+        "evening",
+        "night"
+      ],
+      "description": "When to take the medication"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "taken",
+        "missed",
+        "upcoming"
+      ],
+      "default": "upcoming",
+      "description": "Current status"
+    },
+    "notes": {
+      "type": "string",
+      "description": "Additional notes"
+    }
+  },
+  "required": [
+    "name"
+  ]
+}

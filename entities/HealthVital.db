@@ -1,0 +1,53 @@
+{
+  "name": "HealthVital",
+  "type": "object",
+  "properties": {
+    "type": {
+      "type": "string",
+      "enum": [
+        "blood_sugar",
+        "blood_pressure"
+      ],
+      "description": "Type of vital measurement"
+    },
+    "blood_sugar_value": {
+      "type": "number",
+      "description": "Blood sugar level in mg/dL"
+    },
+    "blood_sugar_timing": {
+      "type": "string",
+      "enum": [
+        "fasting",
+        "before_meal",
+        "after_meal",
+        "bedtime"
+      ],
+      "description": "When the blood sugar was measured"
+    },
+    "systolic": {
+      "type": "number",
+      "description": "Systolic blood pressure"
+    },
+    "diastolic": {
+      "type": "number",
+      "description": "Diastolic blood pressure"
+    },
+    "heart_rate": {
+      "type": "number",
+      "description": "Heart rate in bpm"
+    },
+    "notes": {
+      "type": "string",
+      "description": "Additional notes"
+    },
+    "recorded_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "When the vital was recorded"
+    }
+  },
+  "required": [
+    "type",
+    "recorded_at"
+  ]
+}
